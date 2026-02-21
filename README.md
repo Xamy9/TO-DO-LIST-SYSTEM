@@ -1,0 +1,1 @@
+An effiecient Task Manager System that helps users manage,organize and track their daily tasks. Built in a simple way with the use of conditionals,loops and  functions,whereby users can add, delete and view their tasks with ease. 
